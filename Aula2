@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang pt-br > 
+    <head>
+        <title>Site do Burnes</title>
+    </head>
+    <body>
+        <h1>Olá Mundo</h1>
+        <p>Olá caros alunos</p>
+        <p>Minha página HTML<br>
+        </p>
+        
+            <a href="http://www.grupointegrado.br" title="link para o grupo integrado" target="_blank">
+                Grupo Integrado
+            </a>
+        </p>
+        <p>
+            <img src="medicina.webp" alt="Medicina Integrado" title= "Medicina Integrado 2">
+        </p>
+        <p>
+            <a href="http://grupointegrado.br" title="Pessoas"> 
+                <img src="pessoas.webp" alt="Pessoas"
+                title="Pessoas">
+                </a>
+                </p>
+    </body>
+</html>
